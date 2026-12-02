@@ -1,0 +1,39 @@
+{
+  "currency": "INR",
+  "note": "Researched Bengaluru market rates, Oct 2026 (sources: docs/08_COSTING.md). Fibre wrap, webbing, legs, sundries and labour man-days are assumptions - confirm with suppliers.",
+  "updated_at": "2026-10-07T21:00:00",
+  "materials": {
+    "Wood Frame":      {"unit": "cubic feet",    "rate": 1850, "wastage_pct": 20},
+    "Plywood":         {"unit": "square meters", "rate": 750,  "wastage_pct": 12},
+    "Seat Foam":       {"unit": "kg",            "rate": 265,  "wastage_pct": 8,  "grade_group": "foam"},
+    "Back Foam":       {"unit": "kg",            "rate": 230,  "wastage_pct": 8,  "grade_group": "foam"},
+    "Padding Foam":    {"unit": "kg",            "rate": 200,  "wastage_pct": 10, "grade_group": "foam"},
+    "Fabric":          {"unit": "metres",        "rate": 300,  "wastage_pct": 10, "grade_group": "fabric"},
+    "Fibre Wrap":      {"unit": "square meters", "rate": 35,   "wastage_pct": 10},
+    "Springs":         {"unit": "pieces",        "rate": 22,   "wastage_pct": 0},
+    "Elastic Webbing": {"unit": "metres",        "rate": 15,   "wastage_pct": 5},
+    "Adhesive":        {"unit": "kg",            "rate": 260,  "wastage_pct": 0},
+    "Legs":            {"unit": "pieces",        "rate": 180,  "wastage_pct": 0},
+    "Sundries":        {"unit": "sets",          "rate": 300,  "wastage_pct": 0}
+  },
+  "grades": {
+    "fabric": {
+      "standard": {"label": "Standard fabric (chenille/polyester)", "multiplier": 1.0},
+      "premium":  {"label": "Premium fabric (velvet/designer)",    "multiplier": 2.0}
+    },
+    "foam": {
+      "standard":     {"label": "Standard foam (40D seat / 32D back)", "multiplier": 1.0},
+      "high_density": {"label": "High-resilience foam",                "multiplier": 1.25}
+    }
+  },
+  "labour_by_type": {
+    "1_seater": 3000, "2_seater": 4950, "3_seater": 6900, "4_seater_plus": 8800, "l_shape": 10700
+  },
+  "finishing_by_type": {
+    "1_seater": 500, "2_seater": 700, "3_seater": 900, "4_seater_plus": 1100, "l_shape": 1300
+  },
+  "overhead_pct": 15,
+  "profit_pct": 18,
+  "dealer_markup_pct": 40,
+  "gst_pct": 18
+}

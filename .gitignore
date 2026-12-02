@@ -1,9 +1,55 @@
-__pycache__/
-*.pyc
+﻿# Python environments
 .venv/
 venv/
 env/
-.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local datasets
+Stallion/data/datasets/
+
+# Local inputs
+Stallion/data/inputs/
+
+# Generated outputs
+Stallion/data/outputs/
+
+# Local ML models
+Stallion/data/models/
+
+# Large ML assets
+*.pt
+*.pth
+*.onnx
+
+# CAD / generated binary assets
+*.f3z
+*.step
+*.stp
+*.iges
+*.igs
+*.stl
+
+# Test images
+Stallion/test_sofa.jpg
+Stallion/test_sofa_nobg.jpg
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
 .vscode/
-outputs/
-test_2seater/
+.idea/
+
+# Logs / temporary files
+*.log
+*.tmp
+*.temp
+
+# OS
+.DS_Store
+Thumbs.db
